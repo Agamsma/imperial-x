@@ -10,6 +10,8 @@ Problem statement **SIH26084**: Convective scale nowcasting for Thunderstorms, H
 - **How the engine works:** https://imperial-x-six.vercel.app/method
 - **API docs:** https://imperial-x-six.vercel.app/api/py/docs
 
+<a href="https://imperial-x-six.vercel.app/demo"><img src="docs/screenshots/demo.png" alt="Imperial-X demo dashboard running on synthetic storms" width="100%"></a>
+
 > **Status: idea stage.** Nothing here is a real forecast or an official IMD warning.
 >
 > - **Built:** a synthetic engine (tracking, advection, a small CNN trained on synthetic storms, a 20-member ensemble that is not calibrated), the dashboard and the API. All of it runs on **synthetic storms** made in code.
